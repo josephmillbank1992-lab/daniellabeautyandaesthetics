@@ -135,6 +135,7 @@ for(const[path,page]of Object.entries(pages)){const dir='dist'+(path==='/'?'':pa
 for(const[file,target]of [['src/style.css','style.css'],['src/app.js','app.js'],['src/data.mjs','data.mjs']])await copyFile(file,'dist/'+target);
 await copyFile('src/gallery.mjs','dist/gallery.mjs');
 await cp('assets','dist/assets',{recursive:true});
+await copyFile('google7314956731b84fda.html','dist/google7314956731b84fda.html');
 await writeFile('dist/robots.txt','User-agent: *\n'+(productionIndexing?'Allow: /\nSitemap: '+origin+'/sitemap.xml\n':'Disallow: /\n'));
 if(productionIndexing){const urls=Object.keys(pages).filter(indexable).map(route=>'<url><loc>'+escape(origin+route)+'</loc></url>');await writeFile('dist/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.join('')+'</urlset>\n');}
 await writeFile('dist/404.html','<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex,nofollow"><title>Page not found | Daniella Marie</title><link rel="stylesheet" href="/style.css"><main class="wrap section"><p class="eyebrow">Daniella Marie</p><h1>Let’s find your way.</h1><p>This page isn’t available.</p><a class="button" href="/">Back to home</a></main></html>');
