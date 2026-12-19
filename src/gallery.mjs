@@ -1,6 +1,105 @@
 export const galleryCategories=[["all","All photos"],["training","Academy & training"],["lashes","Lashes & brows"],["skin","Skin & aesthetics"],["clinic","Daniella & the clinic"],["awards","Awards"],["feedback","Client feedback"]];
 export const galleryPhotos=[
   {
+    "id": "junior-mannequin-mapping",
+    "src": "/assets/gallery/junior-mannequin-mapping.jpg",
+    "category": "training",
+    "label": "Lash mapping practice on a mannequin",
+    "width": 1536,
+    "height": 2048,
+    "original": "werewrewr.jpeg"
+  },
+  {
+    "id": "junior-mannequin-lashes",
+    "src": "/assets/gallery/junior-mannequin-lashes.jpg",
+    "category": "training",
+    "label": "Practical lash extension exercises",
+    "width": 1536,
+    "height": 2048,
+    "original": "WhatsApp Imadsfdsfdge 2026-12-14 at 17.29.18.jpeg"
+  },
+  {
+    "id": "junior-masterclass-group",
+    "src": "/assets/gallery/junior-masterclass-group.jpg",
+    "category": "training",
+    "label": "Junior masterclass group celebrating completion",
+    "width": 1536,
+    "height": 2048,
+    "original": "WhatsApp Ifafafafamage 2026-12-14 at 17.29.18.jpeg"
+  },
+  {
+    "id": "junior-masterclass-certificates",
+    "src": "/assets/gallery/junior-masterclass-certificates.jpg",
+    "category": "training",
+    "label": "Junior learners celebrating their certificates",
+    "width": 1536,
+    "height": 2048,
+    "original": "WhatsApp Image 2026-121212-14 at 17.29.14.jpeg"
+  },
+  {
+    "id": "junior-masterclass-celebration",
+    "src": "/assets/gallery/junior-masterclass-celebration.jpg",
+    "category": "training",
+    "label": "Junior masterclass completion celebration",
+    "width": 1536,
+    "height": 2048,
+    "original": "WhatsApp Image 2026-12-14 at 17.29.14.jpeg"
+  },
+  {
+    "id": "december-lash-portrait",
+    "src": "/assets/gallery/december-lash-portrait.jpg",
+    "category": "lashes",
+    "label": "Lash extension styling",
+    "width": 1200,
+    "height": 1600,
+    "original": "WhatsApp Image 2026-12-19 at 09.05.01 (1).jpeg"
+  },
+  {
+    "id": "december-lash-finish",
+    "src": "/assets/gallery/december-lash-finish.jpg",
+    "category": "lashes",
+    "label": "Lash extension finish",
+    "width": 900,
+    "height": 1600,
+    "original": "WhatsApp Image 2026-12-19 at 09.05.01 (2).jpeg"
+  },
+  {
+    "id": "december-lash-detail",
+    "src": "/assets/gallery/december-lash-detail.jpg",
+    "category": "lashes",
+    "label": "Close-up of lash extension styling",
+    "width": 900,
+    "height": 1600,
+    "original": "WhatsApp Image 2026-12-19 at 09.05.01 (3).jpeg"
+  },
+  {
+    "id": "december-aesthetics-results",
+    "src": "/assets/gallery/december-aesthetics-results.jpg",
+    "category": "skin",
+    "label": "Aesthetics portfolio, multiple angles",
+    "width": 1600,
+    "height": 1600,
+    "original": "WhatsApp Image 2026-12-19 at 09.05.01.jpeg"
+  },
+  {
+    "id": "december-lip-result",
+    "src": "/assets/gallery/december-lip-result.jpg",
+    "category": "skin",
+    "label": "Lip enhancement result",
+    "width": 900,
+    "height": 1600,
+    "original": "WhatsApp Image 2026-12-19 at 09.05.02 (1).jpeg"
+  },
+  {
+    "id": "december-lash-look",
+    "src": "/assets/gallery/december-lash-look.jpg",
+    "category": "lashes",
+    "label": "Lash extension look",
+    "width": 900,
+    "height": 1600,
+    "original": "WhatsApp Image 2026-12-19 at 09.05.02.jpeg"
+  },
+  {
     "id": "supplied-01",
     "src": "/assets/gallery/01.jpg",
     "category": "training",
